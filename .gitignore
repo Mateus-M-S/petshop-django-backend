@@ -1,0 +1,82 @@
+# .gitignore para projetos Python/Django
+# Comentários em pt-br
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+env/
+venv/
+.venv/
+ENV/
+venv*/
+pip-wheel-metadata/
+
+# Distribuição / build
+build/
+dist/
+eggs/
+.eggs/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+
+# Logs e cobertura
+*.log
+.coverage
+.coverage.*
+htmlcov/
+.nox/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Configurações locais / segredos
+.env
+.env.*.local
+local_settings.py
+secrets.json
+
+# Django
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+# Não ignorar migrations .py; ignorar caches/compilados dentro delas
+*/migrations/__pycache__/
+*/migrations/*.py[cod]
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# IDEs / editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Outros arquivos temporários
+*.swp
+*.tmp
+*.bak
+*.old
+*.orig
